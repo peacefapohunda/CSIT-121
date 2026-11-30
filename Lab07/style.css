@@ -1,0 +1,243 @@
+/* Overall webpage design */
+* {
+    box-sizing: border-box;
+}
+body {
+    font-family: Arial, sans-serif;
+    background-color: lightpink;
+    color: black;
+    margin: 0;
+    padding: 0;
+    line-height: 1.6;
+}
+
+/* Header appearance */
+header {
+    background-color: purple;
+    color: white;
+    text-align: center;
+    padding: 30px;
+}
+
+/* Navigation menu design */
+nav {
+    background-color: black;
+    text-align: center;
+    padding: 15px;
+}
+
+nav a {
+    display: inline-block;
+    color: white;
+    text-decoration: none;
+    margin: 10px 15px;
+    font-weight: bold;
+}
+
+nav a:hover,
+nav a:focus {
+
+    color: pink;
+    text-decoration: underline;
+}
+
+/* Main page content design */
+main {
+    max-width: 1100px;
+    margin: 30px auto;
+    padding: 20px;
+    background-color: white;
+    border-radius: 8px;
+}
+
+h2 {
+    color: purple;
+    text-align: center;
+}
+
+/* Table wrapper */
+.table-container {
+    overflow-x: auto;
+}
+
+/* Table appearance */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 25px;
+}
+
+caption {
+    font-size: 22px;
+    font-weight: bold;
+    padding: 15px;
+    color: purple;
+}
+th, td {
+    border: 1px solid gray;
+    padding: 15px;
+    text-align: center;
+}
+
+thead th {
+    background-color: purple;
+    color: white;
+}
+
+tbody th {
+    font-size: 24px;
+    font-weight: bold;
+}
+
+/* Colors for each ranking category */
+.tier-s {
+    background-color: pink;
+    color: black;
+}
+
+.tier-a {
+    background-color: lightblue;
+    color: black;
+}
+.tier-b {
+    background-color: lightgreen;
+    color: black;
+}
+
+.tier-c {
+    background-color: yellow;
+    color: black;
+}
+
+.tier-d {
+    background-color: orange;
+    color: black;
+}
+
+/* Bottom section of the table */
+tfoot {
+    background-color: purple;
+    color: white;
+}
+
+/* Table picture formatting */
+table img {
+    width: 100px;
+    height: 100px;
+    object-fit: cover;
+    border-radius: 8px;
+}
+
+/* Form layout and appearance */
+form {
+    max-width: 600px;
+    margin: 20px auto;
+}
+
+label {
+    display: inline-block;
+    margin-bottom: 8px;
+    font-weight: bold;
+}
+
+input[type="text"],
+input[type="email"],
+select,
+textarea {
+    display: block;
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 20px;
+    border: 1px solid gray;
+    border-radius: 5px;
+    box-sizing: border-box;
+    font-family: inherit;
+    font-size: 16px;
+}
+
+fieldset {
+    border: 1px solid gray;
+    border-radius: 5px;
+    padding: 15px;
+    margin-bottom: 20px;
+    min-width: 0;
+}
+
+legend {
+    font-weight: bold;
+    color: purple;
+}
+
+textarea {
+    resize: vertical;
+}
+
+/* Button appearance */
+button {
+    background-color: purple;
+    color: white;
+    padding: 12px 20px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 16px;
+    margin: 5px;
+}
+button:hover {
+    background-color: black;
+}
+
+/* Support for keyboard navigation */
+a:focus-visible,
+input:focus-visible,
+select:focus-visible,
+textarea:focus-visible,
+button:focus-visible {
+    outline: 3px solid purple;
+    outline-offset: 3px;
+}
+nav a:focus-visible {
+    outline-color: pink;
+}
+
+/* Reflection section design */
+section {
+    margin-top: 30px;
+    padding: 20px;
+    background-color: lightpink;
+    border-radius: 8px;
+    line-height: 1.6;
+}
+
+/* Footer appearance */
+footer {
+    background-color: purple;
+    color: white;
+    text-align: center;
+    padding: 15px;
+}
+
+/* Layout for smaller screens */
+@media (max-width: 600px) {
+    main {
+        margin: 15px;
+        padding: 15px;
+    }
+    header {
+        padding: 20px;
+    }
+    th, td {
+        padding: 10px;
+    }
+    nav a {
+        margin: 8px;
+    }
+}
+
+/* Message displayed after form submission */
+#formMessage {
+    color: purple;
+    font-weight: bold;
+    text-align: center;
+    margin-top: 20px;
+}
