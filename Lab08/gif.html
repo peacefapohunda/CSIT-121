@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GIF Image</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+
+body {
+  font-family: "Lato", sans-serif;
+}
+.sidenav {
+  height: 100%;
+  width: 0;
+  position: fixed;
+  z-index: 1;
+  top: 0;
+  left: 0;
+  background-color: #111;
+  overflow-x: hidden;
+  transition: 0.5s;
+  padding-top: 60px;
+}
+.sidenav a {
+  padding: 8px 8px 8px 32px;
+  text-decoration: none;
+  font-size: 25px;
+  color: #818181;
+  display: block;
+  transition: 0.3s;
+}
+.sidenav a:hover {
+  color: #f1f1f1;
+}
+.sidenav .closebtn {
+  position: absolute;
+  top: 0;
+  right: 25px;
+  font-size: 36px;
+  margin-left: 50px;
+}
+
+@media screen and (max-height: 450px) {
+  .sidenav {padding-top: 15px;}
+  .sidenav a {font-size: 18px;}
+}
+</style>
+</head>
+<body>
+<div id="mySidenav" class="sidenav">
+  <a href="javascript:void(0)" class="closebtn" onclick="closeNav()">&times;</a>
+  <a href="jpg.html">JPG</a>
+  <a href="png.html">PNG</a>
+  <a href="gif.html">GIF</a>
+</div>
+<h2>Animated Sidenav Example</h2>
+<p>Click on the element below to open the side navigation menu.</p>
+<span style="font-size:30px;cursor:pointer" onclick="openNav()">&#9776; open</span>
+<script>
+function openNav() {
+  document.getElementById("mySidenav").style.width = "250px";
+}
+function closeNav() {
+  document.getElementById("mySidenav").style.width = "0";
+}
+</script>
+    <main>
+        <h2>Nature GIF Image</h2>
+        <img src="images/Nature.gif" alt="An animated nature image">
+        <h2>Image Description</h2>
+        <p>
+                 This image is an animated nature image. I chose it because
+            it provides a great visual example of a GIF image and shows me the way
+            modern image formats can be used on various websites.
+        </p>
+        <h2>File Type Description</h2>
+        <p>
+             GIF is an image format that is developed by Google. It can work with
+            animated images and still images. And it can give good image
+            quality while it keeps the file sizes small.
+        </p>
+        <h2>Why I Chose This Image</h2>
+        <p>
+            I chose this image because it is visually interesting to me and it
+            gives me an example of how GIF can be utilized for animated content on a website.
+        </p>
+        <h2>Source</h2>
+        <p>
+            I found this image on GIPHY.
+            <a href="https://giphy.com/"
+               target="_blank"
+               rel="noopener noreferrer">
+                View the image source
+            </a>.
+        </p>
+        <h1>Lab 08 Reflection</h1>
+        <p>
+           For this assignment, I made an engaging navigation menu by following the tutorial
+
+           I also discovered the way HTML,JavaScript and CSS function together to enhance the web page navigation.
+
+           Also, for the GIF image I used, it shows the ability of GIFs been able to offer animated content while preserving small file storage size.
+
+            The times that I encountered difficulties, I applied the tutorial and the samples in it to guide and support me in comprehending and correcting the code.
+
+            In conclusion, I got better at comprehending how user-friendly and engaging websites are created.
+
+        </p>
+
+    </main>
+    <footer>
+        <p>CSIT121 Lab 04 - Visual Media Lab</p>
+    </footer>
+</body>
+</html>

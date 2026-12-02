@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PNG Image</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+body {
+  font-family: "Lato", sans-serif;
+}
+
+.sidenav {
+  height: 100%;
+  width: 0;
+  position: fixed;
+  z-index: 1;
+  top: 0;
+  left: 0;
+  background-color: #111;
+  overflow-x: hidden;
+  transition: 0.5s;
+  padding-top: 60px;
+}
+
+.sidenav a {
+  padding: 8px 8px 8px 32px;
+  text-decoration: none;
+  font-size: 25px;
+  color: #818181;
+  display: block;
+  transition: 0.3s;
+}
+
+.sidenav a:hover {
+  color: #f1f1f1;
+}
+
+.sidenav .closebtn {
+  position: absolute;
+  top: 0;
+  right: 25px;
+  font-size: 36px;
+  margin-left: 50px;
+}
+
+@media screen and (max-height: 450px) {
+  .sidenav {padding-top: 15px;}
+  .sidenav a {font-size: 18px;}
+}
+</style>
+</head>
+<body>
+
+<div id="mySidenav" class="sidenav">
+  <a href="javascript:void(0)" class="closebtn" onclick="closeNav()">&times;</a>
+  <a href="jpg.html">JPG</a>
+  <a href="png.html">PNG</a>
+  <a href="gif.html">GIF</a>
+</div>
+
+<h2>Animated Sidenav Example</h2>
+<p>Click on the element below to open the side navigation menu.</p>
+<span style="font-size:30px;cursor:pointer" onclick="openNav()">&#9776; open</span>
+
+<script>
+function openNav() {
+  document.getElementById("mySidenav").style.width = "250px";
+}
+
+function closeNav() {
+  document.getElementById("mySidenav").style.width = "0";
+}
+</script>
+    <header>
+        <h1>PNG Image Example</h1>
+    </header>
+    <main>
+        <h2>Butterfly Image</h2>
+        <img src="images/Butterfly.png" alt="A Common Lime Butterfly">
+        <h2>Image Description</h2>
+        <p>
+            This image shows a Common Lime Butterfly. I chose it because
+            the butterfly has an interesting patterns and detailing which makes
+            it a good example of a web image.
+        </p>
+        <h2>File Type description</h2>
+        <p>
+            PNG means Portable Network Graphics. PNG is mostly utilized 
+            for images that requires good quality. 
+            PNG files helps to retain image quality without losing so much quality
+            
+        </p>
+        <h2>Why I Chose This Image</h2>
+        <p>
+            I chose this butterfly image because it has clear details and
+            patterns that make it easy to see how a PNG image can be used
+            on a website.
+        </p>
+        <h2>Source</h2>
+        <p>
+             I found this image on Wikimedia Commons.
+            <a href="https://commons.wikimedia.org/wiki/Category:Butterflies#/media/File:Common_Lime_Butterfly_,_Janakpur.jpg"
+               target="_blank"
+               rel="noopener noreferrer">
+                View the image source
+            </a>.
+        </p>
+    </main>
+    <footer>
+        <p>CSIT121 Lab 04 - Visual Media Lab</p>
+    </footer>
+</body>
+</html>
