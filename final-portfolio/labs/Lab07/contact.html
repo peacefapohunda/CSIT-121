@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Reliable Car Brands - Contact</title>
+    <link rel="stylesheet" href="../../style.css">
+</head>
+<header> 
+     <nav>
+      <ul class="nav-menu"> 
+        <a href="../../home.html"> Home</a>
+        <a href="../../midterm.html">My Midterm Lab Assignments</a>
+        <a href="../../final-labs.html">My Final Lab LabAssignments </a>
+        <a href="../../reflection.html">Reflection</a>
+      </ul>
+    </nav>
+</header>
+<body>
+    <header>
+        <h1>Reliable Car Brands Tier List</h1>
+        
+    </header>
+    <nav aria-label="Main navigation">
+        <a href="index.html">Home</a>
+        <a href="tierlist.html">Tier List</a>
+        <a href="contact.html">Contact</a>
+    </nav>
+
+    <main>
+        <h2>Share Your Opinion</h2>
+    
+        <form id="contactForm" action="#" method="post">
+            <label for="name">Full Name:</label>
+            <input type="text" id="name" name="name" required>
+
+            <label for="email">Email Address:</label>
+            <input type="email" id="email" name="email" required>
+
+            <label for="favorite">Select your favorite car brand</label>
+            <select id="favorite" name="favorite">
+
+                <option value="">Select a car brand</option>
+                <option value="Toyota">Toyota</option>
+                <option value="Honda">Honda</option>
+                <option value="Mazda">Mazda</option>
+                <option value="Nissan">Nissan</option>
+                <option value="Jeep">Jeep</option>
+            </select>
+
+             <div>
+      <p>Do you agree with my ranking?</p>
+      <label><input type="radio" name="agree" value="Yes" required> Yes</label>
+      <label><input type="radio" name="agree" value="No"> No</label>
+     </div>
+            <div>
+                <legend>Which car brands do you think should have a higher ranking?</legend>
+
+                <input type="checkbox" id="honda" name="higher-ranking" value="Honda">
+                <label for="honda">Honda</label>
+                <br>
+
+                <input type="checkbox" id="mazda" name="higher-ranking" value="Mazda">
+                <label for="mazda">Mazda</label>
+                <br>
+
+                <input type="checkbox" id="nissan" name="higher-ranking" value="Nissan">
+                <label for="nissan">Nissan</label>
+                <br>
+
+                <input type="checkbox" id="jeep" name="higher-ranking" value="Jeep">
+                <label for="jeep">Jeep</label>
+            </div>
+
+            <label for="comments">Additional Comments:</label>
+            <textarea id="comments" name="comments" rows="5" cols="40"
+                placeholder="  Write a comment "></textarea>
+
+            <button type="submit">Submit My Response</button>
+            <button type="reset">Clear Form</button>
+        </form>
+        <p id="formMessage" role="status"></p>
+    </main>
+    <footer>
+        <p>CSIT 121 Lab 07: Tables and Forms</p>
+    </footer>
+    <script>
+
+        document.getElementById('myform').addEventListener('submit', function(event) {
+            event.preventDefault(); //stop the browser from submitting the form because this script is handling it. 
+
+            //all the following code get the info from the form and puts it in a constant
+            const name = document.getElementById('name').value;
+            const email = document.getElementById('email').value;
+            const genre = document.getElementById('genre').value;
+            const theater = document.querySelector('input[name="theater"]:checked').value;
+            const newsletter = document.getElementById('newsletter').checked ? 'yes' : 'no';
+            const comments = document.getElementById('comments').value;
+
+            //put all the form info into a one long string
+            const data = `Name: ${name}\nEmail: ${email}\nFavorite Movie Genre: ${genre}\nLike Theaters: ${theater}\nJoin Newsletter: ${newsletter}\nComments: ${comments}`;
+            
+            //The remaining code is used to create and download a text file from the browser - see comments after each line
+            const blob = new Blob([data], { type: 'text/plain' }); //create a blob object and put all the data in it
+            const url = URL.createObjectURL(blob); //create a temp URL to reference the blob
+            const a = document.createElement('a'); //dynamically create an anchor tag
+            a.href = url; //use the blog URL you generated for the dynamically created anchor tag
+            a.download = 'form-data-from-' + name + '.txt'; //create the file name that will be used
+            a.click(); //simulate the clicking of the anchor tag your created 
+            URL.revokeObjectURL(url); //dump the temporary URL - it's no longer needed. 
+        });
+
+    </script>
+
+</body>
+
+</html>
