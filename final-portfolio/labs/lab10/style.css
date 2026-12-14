@@ -1,0 +1,48 @@
+
+body {
+    font-family: "Times New Roman", serif;
+    background-image: url("Lab10 image.jpg");
+    background-size: cover;
+    background-position: center;
+    color: black;
+    margin: 0;
+    line-height: 1.6;
+}
+
+header, footer {
+    background-color: blue;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+nav {
+    background-color: black;
+    text-align: center;
+    padding: 15px;
+}
+
+nav a {
+    color: white;
+    padding: 10px;
+}
+
+nav a:hover {
+    background-color: pink;
+    color: black;
+}
+
+main {
+    background-color: lightgray;
+    max-width: 900px;
+    margin: 30px auto;
+    padding: 20px;
+}
+
+h2 {
+    color: darkblue;
+}
+
+p, li {
+    margin-bottom: 15px;
+}
